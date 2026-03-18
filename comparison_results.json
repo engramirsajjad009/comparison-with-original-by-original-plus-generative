@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "date": "2026-03-19 02:25:24",
+    "original_results_source": "/home/halyk-rtx5090/Amir Sajjad Project work/Multi-Task-Attention-Guided-Deep-Learning/experiments_20250317/Original_Training/results",
+    "genai_results_source": "/home/halyk-rtx5090/Amir Sajjad Project work/Multi-Task-Attention-Guided-Deep-Learning/experiments_20250317/Generative_AI/Original_Plus_Generative/results"
+  },
+  "original_model": {
+    "dataset": {
+      "total_images": 410,
+      "train_size": 287,
+      "val_size": 61,
+      "test_size": 62
+    },
+    "pathology": {
+      "accuracy": 0.8871,
+      "auc": 0.8323,
+      "f1": 0.4615,
+      "precision": 0.75,
+      "recall": 0.3333,
+      "brier": 0.0895,
+      "ece": 0.0414,
+      "confusion_matrix": [
+        [
+          52,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    "density": {
+      "accuracy": 0.6129
+    }
+  },
+  "generative_ai_model": {
+    "dataset": {
+      "total_images": 6410,
+      "original": 410,
+      "generated_healthy": 3000,
+      "generated_malignant": 3000,
+      "train_size": 4487,
+      "val_size": 961,
+      "test_size": 962
+    },
+    "pathology": {
+      "accuracy": 0.9958,
+      "auc": 1.0,
+      "f1": 0.9956,
+      "precision": 0.9956,
+      "recall": 0.9956,
+      "brier": 0.0025,
+      "ece": 0.0053,
+      "confusion_matrix": [
+        [
+          501,
+          2
+        ],
+        [
+          2,
+          457
+        ]
+      ]
+    },
+    "density": {
+      "accuracy": 0.9771,
+      "f1_macro": 0.6903,
+      "f1_weighted": 0.976,
+      "kappa": 0.9567,
+      "per_class_accuracy": {
+        "Density 1": 0.9545,
+        "Density 2": 0.9787,
+        "Density 3": 0.985,
+        "Density 4": 0.0
+      },
+      "confusion_matrix": [
+        [
+          21,
+          1,
+          0,
+          0
+        ],
+        [
+          5,
+          460,
+          5,
+          0
+        ],
+        [
+          5,
+          2,
+          459,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "comparison": {
+    "dataset_size_increase": 6000,
+    "cancer_accuracy_improvement": 0.10870000000000002,
+    "cancer_auc_improvement": 0.16769999999999996,
+    "density_accuracy_improvement": 0.36419999999999997,
+    "false_negatives_reduction": 4,
+    "brier_improvement": 0.087,
+    "ece_improvement": 0.0361
+  }
+}

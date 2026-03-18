@@ -1,0 +1,7 @@
+Metric,Original,Generative AI Enhanced,Absolute Improvement,Relative Improvement
+Dataset Size,410,"6,410","+6,000 images",+1463%
+Cancer Detection Accuracy,88.71%,99.58%,+10.87%,+12.3%
+Cancer Detection AUC,0.8323,1.0000,+0.1677,+20.2%
+Cancer F1-Score,0.4615,0.9956,+0.5341,+115.7%
+False Negatives (Missed Cancers),6,2,-4 cancers,-66.7%
+Density Classification Accuracy,61.29%,97.71%,+36.42%,+59.4%

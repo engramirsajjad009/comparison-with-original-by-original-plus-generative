@@ -1,0 +1,8 @@
+Component,Original,Generative AI Enhanced,Increase
+Original INbreast Images,410,410,—
+Generated Healthy Images,0,"3,000","+3,000"
+Generated Malignant Images,0,"3,000","+3,000"
+Total Training Images,287,"4,487","+4,200"
+Validation Images,61,961,+900
+Test Images,62,962,+900
+Total Dataset,410,"6,410","+6,000"

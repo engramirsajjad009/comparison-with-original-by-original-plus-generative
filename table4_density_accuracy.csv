@@ -1,0 +1,5 @@
+Density Class,Samples in Test,Correct Predictions,Accuracy
+Density 1,22,21,95.5%
+Density 2,470,460,97.9%
+Density 3,466,459,98.5%
+Density 4,4,0,0.0%
